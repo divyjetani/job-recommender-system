@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+.btn-my {
+  border: none;
+  border-radius: 10px;
+  padding: 6px 12px;
+  font-size: 1rem;
+  cursor: pointer;
+  background: rgba(60, 131, 175, 0.95);
+  color: #fef9c3;
+  border: 1px solid rgba(21, 250, 139, 0.8);
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+.btn-my:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 14px rgba(21, 250, 132, 0.7);
+}
+
+#root{
+    background-color: rgb(228, 255, 225);
+}

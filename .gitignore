@@ -1,0 +1,5 @@
+extra code/
+frontend/node_modules/
+backend/.venv/
+backend/recommender/job_data_2021.ldjson
+backend/processed_jobs.pkl
